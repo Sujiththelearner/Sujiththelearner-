@@ -1,5 +1,6 @@
 # Sujiththelearner-
 
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:191970,100:00BFFF&height=200&section=header&text=SUJITH&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=GAME%20HARD%20%7C%20CODE%20HARDER&descAlignY=55&descSize=18" width="100%" />
